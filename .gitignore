@@ -1,0 +1,22 @@
+# Python
+.venv/
+.venv-old/
+__pycache__/
+*.py[cod]
+
+# Jupyter
+.ipynb_checkpoints/
+
+# VS Code and macOS
+.vscode/
+.DS_Store
+
+# AWS Elastic Beanstalk
+.elasticbeanstalk/
+
+# Secrets
+.env
+.env.*
+
+# Archives
+*.zip

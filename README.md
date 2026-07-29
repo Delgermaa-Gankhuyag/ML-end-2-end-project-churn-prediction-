@@ -1,0 +1,3 @@
+# Customer churn prediction end-2-end ML project
+
+In this project, a churn prediction of customers of a bank was made by a ML model. This project is a supervised classification prediction using a dataset from the Kaggle. This project only uses the Logistic regression for model fitting because the aim of the project is that developing end-to-end machine learning project, implementing from choosing data to deploying the final fitted model into AWS web service. This project consists of data preperation, EDA (exploratory data analysis), dataset splitting, model training, hyperparameter and model tuning by 10-fold cross-validation, testing the models by using accuracy metrics such as precision, recall, ROC curve and AUC, and finally the model deployment to AWS web service.
